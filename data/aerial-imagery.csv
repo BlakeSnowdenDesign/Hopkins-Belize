@@ -1,0 +1,10 @@
+date,record_id,collection,coverage_status,preview_url,notes
+1962-05-16,DS09034A014MC059,USGS Declassified Data 1,catalog hit,https://ims.cr.usgs.gov/browse/DIT/9034A/014M/C/DS09034A014MC059.jpg,Post-Hattie; browse image only
+1963-08-29,DS09058A046MC057,USGS Declassified Data 1,catalog hit,,Full resolution not obtained
+1964-06-19,DS09065A093MC078,USGS Declassified Data 1,catalog hit,,Full resolution not obtained
+1968-03-25,DS1046-2173DA035,USGS Declassified Data 1,footprint checked,https://ims.cr.usgs.gov/browse/DIT/1046-2/173D/A/DS1046-2173DA035.jpg,CORONA stereo coverage; full resolution not obtained
+1968-03-25,DS1046-2173DF034,USGS Declassified Data 1,catalog hit,,Related frame
+1968-03-25,DS1046-2173DF035,USGS Declassified Data 1,catalog hit,,Related frame
+1979-03-23,DZB1215-500048L002001,USGS Declassified Data 2,catalog hit,,KH-9
+1979-03-23,DZB1215-500048L003001,USGS Declassified Data 2,footprint checked,https://ims.cr.usgs.gov/browse/declassii/1215-5/00048/DZB1215-500048L003001-00105.jpg,KH-9; full resolution not obtained
+1979-03-23,DZB1215-500048L004001,USGS Declassified Data 2,catalog hit,,KH-9

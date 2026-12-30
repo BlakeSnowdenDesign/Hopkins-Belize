@@ -1,0 +1,90 @@
+{
+  "type": "FeatureCollection",
+  "name": "Sittee River approximate research points (not cadastral)",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.2938,
+          16.8302
+        ]
+      },
+      "properties": {
+        "name": "Lot 2 approximate center",
+        "confidence_note": "Approximation from prior overlay; not surveyed"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.2934,
+          16.8293
+        ]
+      },
+      "properties": {
+        "name": "Entry 23957 subdivision approximate center",
+        "confidence_note": "Approximation, no legal boundary"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.29083,
+          16.82556
+        ]
+      },
+      "properties": {
+        "name": "Modern Freetown locality marker",
+        "confidence_note": "Modern locality reference; not historical settlement extent"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.294,
+          16.823
+        ]
+      },
+      "properties": {
+        "name": "1940 Freetown settlement symbol approximate location",
+        "confidence_note": "Visual interpolation from 1:250,000 map; substantial error possible"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.30944,
+          16.82639
+        ]
+      },
+      "properties": {
+        "name": "High Sand locality",
+        "confidence_note": "Locality reference"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -88.28671,
+          16.83239
+        ]
+      },
+      "properties": {
+        "name": "Boom Creek locality",
+        "confidence_note": "Locality reference"
+      }
+    }
+  ]
+}
